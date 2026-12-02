@@ -1,16 +1,17 @@
-## Hi there 👋
+### Olá, eu sou o Gabriel Rossbach 👋
 
-<!--
-**Gabriel-rossbach/Gabriel-rossbach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em **arquitetura backend, automação e sistemas distribuídos com agentes de IA**.
 
-Here are some ideas to get you started:
+- 🔭 Trabalhando atualmente no **[Colab-Agent](https://github.com/Gabriel-rossbach/Colab-Agent)** — orquestrador distribuído de pesquisa e automação web rodando em fleet no Google Colab e Oracle Cloud.
+- 🛠️ Stack principal: **Java (Spring Boot)**, **Python**, **Dart/Flutter**, **Linux** e **Docker**.
+- 📫 Contato: [LinkedIn](https://www.linkedin.com/in/gabriel-rossbach-da-silva-431901347/) • `rossbachgabriel@gmail.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tecnologias & Ferramentas
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
